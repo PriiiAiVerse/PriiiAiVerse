@@ -13,8 +13,8 @@
 
 ## 🧩 About Me
 
-I'm on a continuous journey of learning and building in the world of **Artificial Intelligence**, **Machine Learning**, **NLP**, and **Intelligent Systems**.  
-Starting with Python in 2023, I progressed from ML models to deploying deep learning solutions, and now exploring **LLMs**, **Agents**, and **AI-powered applications**.
+I'm on a continuous journey of learning and building in the world of ** Data ** , **Artificial Intelligence**, **Machine Learning**, **NLP**, and **Intelligent Systems**.  
+Starting with Python in 2023, I progressed from Data Analysis to ML models, deploying deep learning solutions, and now exploring **LLMs**, **Agents**, and **AI-powered applications**.
 
 Along the way, I’ve explored data analysis, web apps, recommendation engines, automation bots, and more — all while focusing on understanding the **why**, not just the how.
 
@@ -32,10 +32,11 @@ Along the way, I’ve explored data analysis, web apps, recommendation engines, 
 - **Early 2024** — Entered the world of ML with datasets, classification , regression models and hands-on data exploration through Power BI dashboards.
 - **Mid-Late 2024** — Neural Network Unexpectedly immersed me in deep learning ! Explored CNNs and worked with **VGG16**, **ResNet**, **InceptionV3**, **UNet**, and **MobileNet**.
 - **Early 2025** — Even had a chance to write  research paper  on Autism Spectrum Disorder using InceptionV3.
-- **2025** — Inspired by OpenAI and DeepSeek, I entered **NLP & LLMs**, exploring **transformers**, **LLMs**, and now building **AI agents** using tools like LangChain and LangGraph.
+- **2025** — After deep learning, I entered **NLP**, exploring **transformers**, **LLMs**, and now building **AI agents** using tools like LangChain and LangGraph.
+- **Mid-Late 2025** — Inspired by OpenAI and DeepSeek, I entered deep in **LLMs**, exploring **BERT**, **GPT**, and now tring to build **AI agents** using tools like LangChain and LangGraph.
+- **2026** — In the midst of Ai, start basic understanding of cloud computing as data storage became a big part of Ai 
 
 I love blending science with storytelling — and I'm always ready to turn models into magic.
-
 ---
 ```mermaid
 timeline
@@ -56,8 +57,10 @@ timeline
     2025 (Feb - April) :  Natural Language Processing 
     From basic text preprocessing to transformers, BERT exploration.
 
-    2025- present :  LLMs  and AI agents 
+    2025  :  LLMs  and AI agents 
     Entered the world of transformers, LLMs, and AI agents.
+
+    2026 :  Ai and Cloud -> AWS , AZURE  (side by side)
 
 ```
 ---
@@ -94,9 +97,12 @@ The main and most time-intensive projects — those that helped me deeply unders
 ---
 
 ### 📊 Data Analytics & Business Intelligence  
-**Tools Used:** SQL · Python · Power BI
+**Tools Used:**  · Excel · SQL · Python · Power BI
 
 These projects helped me explore business decision-making using data. I learned how to extract, transform, and visualize data to deliver actionable insights for stakeholders.
+
+- **[Vrindra-Store-Annual-Report](https://github.com/PriiiAiVerse/Vrindra-Store-Annual-Report)**  
+ This data analytics project uses Microsoft Excel to clean, process, analyze, and visualize online sales data across multiple e-commerce channels.
 
 - **[Banking-Case-Analysis](https://github.com/PriiiAiVerse/Banking-Case-Analysis)**  
   A risk analytics project to determine applicant credibility for loans using SQL, Python, and Power BI.
@@ -136,6 +142,9 @@ I applied machine learning and deep learning to structured and image data. This 
 
 I built intelligent systems to understand user preferences and return personalized results using metadata and content-based filtering techniques.
 
+- **[Multimodal-chatbot](https://github.com/PriiiAiVerse/Multimodal-chatbot)**  
+   AI-driven chatbot that understands both text and image queries to help users find fashion products quickly (NLP) and CLIP LLM to understand img queries.
+
 - **[Movie-Recommendation-using-API](https://github.com/PriiiAiVerse/Movie-Recommendation-using-API)**  
   Recommends similar movies using metadata like cast, genre, plot, and user input. Deployed using Streamlit.
 
@@ -146,6 +155,9 @@ I built intelligent systems to understand user preferences and return personaliz
 
 My latest learning journey involves working with LLMs and agents. These projects taught me about Retrieval-Augmented Generation (RAG), prompt engineering, and memory-efficient model loading.
 
+- **[Data-Analytics-using-AI-Agent](https://github.com/PriiiAiVerse/Data-Analytics-using-AI-Agent)**  
+   Built with Python this agent serves as an intelligent companion for data analysts with PostgreSQL data management and natural-language interaction (lllm API).
+  
 - **[LLM-RAG-Pipeline](https://github.com/PriiiAiVerse/LLM-RAG-Pipeline)**  
   PDF-based information extraction and Q&A using a Gemma LLM in a RAG-inspired setup.
 
@@ -180,7 +192,7 @@ These small yet interesting projects helped me understand how user interaction c
 ### 🧪 Mini Python Projects & Fun Apps  
 **Tools Used:** Tkinter · matplotlib · TextBlob · PyPDF2 · img2pdf · pillow · Python core libraries 
 
-These beginner to intermediate-level mini projects were fun ways to practice Python concepts, logic building, GUI development, and error handling.
+These beginner to intermediate-level mini projects were fun ways to practice Python concepts, logic building, GUI development, and error handling.These projects were made in 2023 as lab activity so it might be very basic.
 
 - **[Password_generator_App](https://github.com/PriiiAiVerse)** — Create strong random passwords
 - **[Weight_Convertor_App](https://github.com/PriiiAiVerse)** — GUI weight conversion app
@@ -192,10 +204,6 @@ These beginner to intermediate-level mini projects were fun ways to practice Pyt
 - **[Img-to-PDF-Convert](https://github.com/PriiiAiVerse/Img-to-PDF-Convert)**  - GUI to convert, split, and merge PDFs from images or other files.
 
 ---
-*More domain-specific and exploratory projects are being uploaded every week — including projects in Machine Learning, NLP, Data Warehousing, Dashboards, and Agents.*
-
----
-
 
 ## 🎀 Fun Side of Me
 
@@ -204,9 +212,9 @@ These beginner to intermediate-level mini projects were fun ways to practice Pyt
   <img src="https://media.tenor.com/I6kN-6X7nhAAAAAj/anime-wave.gif" width="250px" />
 </p>
 
-- 🎮 I love anime-inspired tech themes , arts , paintings .
-- 🌌 Favorite themes: futuristic tech, cyberpunk AI, and character-driven design  
-- 👾 I believe in creativity & curiosity
+- 🎮 I love to do arts and paintings or watch anime.
+- 🌌 Favorite themes: futuristic tech or character-driven design. 
+- 👾 I believe in creativity and try to create as one.
 
 ---------
 
