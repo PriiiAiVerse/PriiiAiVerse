@@ -22,9 +22,7 @@ Along the way, I’ve explored data analysis, web apps, recommendation engines, 
 
 ## 🚀 What I'm Up To
 
-- 📌 Actively uploading projects — not all at once to keep things clean.
-- 🛠️ The major, time-intensive projects from each domain will be up in 2 weeks .
-- 🔄 Gradually pushing smaller, practical projects from each topic I’ve explored.
+- 📌 Actively creating new projects of domain i explore.
 
 ### 🧠 My Journey So Far
 
@@ -34,7 +32,7 @@ Along the way, I’ve explored data analysis, web apps, recommendation engines, 
 - **Early 2025** — Even had a chance to write  research paper  on Autism Spectrum Disorder using InceptionV3.
 - **2025** — After deep learning, I entered **NLP**, exploring **transformers**, **LLMs**, and now building **AI agents** using tools like LangChain and LangGraph.
 - **Mid-Late 2025** — Inspired by OpenAI and DeepSeek, I entered deep in **LLMs**, exploring **BERT**, **GPT**, and now tring to build **AI agents** using tools like LangChain and LangGraph.
-- **2026** — In the midst of Ai, start basic understanding of cloud computing as data storage became a big part of Ai 
+- **2026** — In the midst of Ai, start basic understanding of cloud computing as data storage has gradually became an important part of Ai 
 
 I love blending science with storytelling — and I'm always ready to turn models into magic.
 ---
@@ -90,7 +88,7 @@ timeline
 
 ## 🎮 Projects That Power Up My XP
 
-Over time, I've worked on various real-world and practice-based projects across data analytics, machine learning, deep learning, and AI. I'm in the process of uploading more of them regularly to avoid piling everything up at once.
+Over time, I've worked on various real-world and practice-based projects across data analytics, machine learning, deep learning, and AI. I'm in the process of uploading more of them regularly to avoid piling everything up at once but honestly i always fails on uploading regularly.
 
 The main and most time-intensive projects — those that helped me deeply understand different domains — are already uploaded below. I'm continuing to add more projects from different areas of my learning journey, one by one. 📚✨
 
@@ -153,7 +151,7 @@ I built intelligent systems to understand user preferences and return personaliz
 ### 🧠 LLMs & AI Agents  
 **Tools Used:** LangChain · Transformers · Mistral 7B · Gemma · Huggingface · PyMuPDF
 
-My latest learning journey involves working with LLMs and agents. These projects taught me about Retrieval-Augmented Generation (RAG), prompt engineering, and memory-efficient model loading.
+My latest learning journey involves working with LLMs and agents. These projects taught me about Multiple use of LLMs, Retrieval-Augmented Generation (RAG), prompt engineering, and memory-efficient model loading.
 
 - **[Data-Analytics-using-AI-Agent](https://github.com/PriiiAiVerse/Data-Analytics-using-AI-Agent)**  
    Built with Python this agent serves as an intelligent companion for data analysts with PostgreSQL data management and natural-language interaction (lllm API).
